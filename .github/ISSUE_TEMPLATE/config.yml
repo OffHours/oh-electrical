@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/OffHours/oh-electrical/discussions/new?category=q-a
+    about: Questions about using OH-Electrical
+  - name: Open the app
+    url: https://ohengineering.se/oh-electrical-en/
+    about: The OH-Electrical beta
