@@ -1,6 +1,6 @@
 # OH-Electrical – beta feedback
 This is where bugs, questions and feature ideas for the OH-Electrical beta are collected.
-The app: https://ohengineering.se/oh-electrical-en/
+The app: https://ohengineering.se/app/oh-electrical/
 
 Use the **Issues** tab to report a bug or suggest a feature, and **Discussions** for questions.
 
