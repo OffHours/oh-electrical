@@ -30,11 +30,10 @@ body:
     attributes:
       label: App version
       placeholder: shown in the app (Menu → About), or the date you used it
-  - type: dropdown
+  - type: input
     id: browser
     attributes:
       label: Browser
-      options: [Chrome, Edge, Firefox, Safari, Other]
   - type: textarea
     id: files
     attributes:
