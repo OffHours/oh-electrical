@@ -18,5 +18,5 @@ body:
   - type: input
     id: importance
     attributes:
-      label: How important is it for your work? eg: Nice to have, Important, Blocks my work
+      label: How important is it for your work? Nice to have, Important, Blocks my work etc.
       
