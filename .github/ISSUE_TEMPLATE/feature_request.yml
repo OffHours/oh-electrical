@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new feature or an improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the task or problem, e.g. "I need to draw a reversing starter quickly".
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should it work?
+      description: Your idea. Sketches or screenshots from other programs are welcome.
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is it for your work?
+      options: [Nice to have, Important, Blocks my work]
